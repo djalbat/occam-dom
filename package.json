@@ -17,6 +17,7 @@
     "@swc/core": "1.13.20",
     "easy": "^25.1.8",
     "easy-layout": "^6.0.390",
+    "easy-with-style": "^3.0.630",
     "esbuild": "0.11.14",
     "juxtapose": "^4.0.147",
     "lively-cli": "^3.0.3",
